@@ -2,6 +2,7 @@
 2. Download docker-compose resources from this repo and extract files from postgres+daemon+agent+webgui to /docker directory
 3. Remove all the README.md files
 4. Set machine's hostname in variables:
+- INSTANCE_DAEMON_API_URL in ```daemon/daemon.env``` file
 - QUARKUS_REST_CLIENT_DAEMON_URL in ```agent/agent.env``` file
 - API_URL & WS_URL in ```docker-compose.yml``` file
 5. Create and run Printstat services by
