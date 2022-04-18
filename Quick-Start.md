@@ -5,5 +5,6 @@
 - INSTANCE_DAEMON_API_URL in ```daemon/daemon.env``` file
 - QUARKUS_REST_CLIENT_DAEMON_URL in ```agent/agent.env``` file
 - API_URL & WS_URL in ```docker-compose.yml``` file
+- server_name in ```nginx/nginx.conf``` file
 5. Create and run Printstat services by
 ```docker-compose up -d```
