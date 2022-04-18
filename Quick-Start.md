@@ -1,6 +1,6 @@
 1. Run Linux machine with internet access, docker daemon and docker-compose installed
 2. Download docker-compose resources from this repo and extract files from postgres+daemon+agent+webgui to /docker directory
-3. Remove all the READMR.md files
+3. Remove all the README.md files
 4. Set machine's hostname in variables:
 - QUARKUS_REST_CLIENT_DAEMON_URL in ```agent/agent.env``` file
 - API_URL & WS_URL in ```docker-compose.yml``` file
