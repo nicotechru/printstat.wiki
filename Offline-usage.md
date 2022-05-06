@@ -5,3 +5,4 @@ https://docs.docker.com/compose/install/
 For example:
 https://github.com/docker/compose/releases/download/v2.5.0/docker-compose-linux-x86_64
 3. Docker-compose resources from this repo
+https://github.com/nicotechru/printstat/archive/refs/heads/main.zip
