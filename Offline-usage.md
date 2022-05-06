@@ -1,7 +1,7 @@
 To deploy Printstat on the server without internet access you have to prepare:
 1. Docker images for [docker load](https://docs.docker.com/engine/reference/commandline/load/) ([See docker save](https://docs.docker.com/engine/reference/commandline/save/))
 
-To extract the image on target system use command:
+To extract the image on target system use command (for each image):
 
 `docker load < postgres.tar.gz`
 
