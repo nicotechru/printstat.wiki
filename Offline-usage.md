@@ -7,6 +7,7 @@ To extract the image on target system use command (for each image):
 
 2. Docker-compose binary
 https://docs.docker.com/compose/install/
+
 For example:
 https://github.com/docker/compose/releases/download/v2.5.0/docker-compose-linux-x86_64
 
