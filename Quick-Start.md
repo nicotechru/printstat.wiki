@@ -7,9 +7,9 @@ chown -R 185 daemon/data
 chown -R 185 agent/data
 ```
 5. Set machine's hostname in variables:
-- INSTANCE_DAEMON_API_URL in ```daemon/daemon.env``` file
-- QUARKUS_REST_CLIENT_DAEMON_URL in ```agent/agent.env``` file
-- API_URL & WS_URL in ```docker-compose.yml``` file
+- **INSTANCE_DAEMON_API_URL** in ```daemon/daemon.env``` file
+- **QUARKUS_REST_CLIENT_DAEMON_URL** in ```agent/agent.env``` file
+- **API_URL** & **WS_URL** in ```docker-compose.yml``` file
 - **server.server_name** and **upstream.agent.server** in ```nginx/nginx.conf``` file
 6. Create and run Printstat services by
 ```docker-compose up -d```
