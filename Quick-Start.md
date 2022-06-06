@@ -1,10 +1,12 @@
 1. Run Linux machine with internet access, docker daemon and docker-compose installed
 2. Download docker-compose resources from this repo and extract files from postgres+daemon+agent+webgui to /docker directory
 3. Remove all the README.md files
-4. Set up directory permissions
+4. Set up permissions
 ```
 chown -R 185 daemon/data
 chown -R 185 agent/data
+chmod +x agent/data/walk.sh
+chmod +x agent/data/walk-internal.sh
 ```
 5. Set machine's hostname in variables:
 - **INSTANCE_DAEMON_API_URL** in ```daemon/daemon.env``` file
