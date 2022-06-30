@@ -1,5 +1,5 @@
 1. Run Linux machine with internet access, docker daemon and docker-compose installed
-2. Download docker-compose resources from this repo and extract files from postgres+daemon+agent+webgui to /docker directory
+2. Download docker-compose resources from this repo and extract files from postgres+daemon+agent+webgui to /opt/printstat directory
 3. Remove all the README.md files
 4. Set up permissions
 ```
